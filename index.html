@@ -1,14 +1,74 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="pt-br">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ESPECIFICIDADE</title>
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+
+    <div id="inicio">
+       <main>
+        <h1>CASCATA, ESPECIFICIDADE, COMBINADORES, BOX MODEL E DISPLAY</h1>
+        <br>
+            <h2>CASCATA</h2>
+        <h3>Como funciona a regra da cascata no CSS?</h3>
+        <p>A regra da cascata no CSS funciona <strong>determinando a prioridade de estilos quando há conflitos, seguindo uma hierarquia de importância, origem, especificidade e ordem de declaração.</strong> O navegador analisa todas as declarações de estilo para um elemento e, em caso de empate em especificidade e importância, a declaração mais recentemente aplicada vencerá, definindo o estilo final da propriedade</p>
+        
+    </div>
+    <br>
+    <div>
+        <h2>ESPECIFICIDADE</h2>
+        <h3>O que é especificidade e qual a diferença entre a especificidade do seletor pela tag, seletor pela classe e seletor pelo id?</h3>
+        <p>Especificidade <strong>é um cálculo que determina quais estilos CSS serão aplicados quando houver conflito de regras para o mesmo elemento, sendo que a regra com maior especificidade prevalece.</strong> A diferença entre seletores de ID, classe e tag é que o seletor de ID (#) é o mais específico, pois seleciona um único elemento com um ID exclusivo; o seletor de classe (.) é intermediário, selecionando múltiplos elementos com a mesma classe; e o seletor de tag <strong>(ex: p, div)</strong> é o menos específico, pois seleciona todos os elementos desse tipo na página. </p>
+        <ul>
+            <li>
+                <h3>Estilos em linha</h3>
+                <p>São aplicados diretamente no HTML <strong> <code>(ex: &lt;p style="color: red;"&gt;).</code> </strong> </p>
+            </li>
+            <li>
+                <h3>Seletores de ID</h3>
+                <p> Selecionam um único elemento com um ID exclusivo <strong>(ex: #meuId).</strong> </p>
+            </li>
+            <li>
+                <h3>Seletores de classe, pseudoclasses e seletores de atributo</h3>
+                <p>Selecionam múltiplos elementos que compartilham um atributo de classe, uma pseudoclasse <strong>(como: hover)</strong> ou um atributo específico. </p>
+            </li>
+            <li>
+                <h3>Seletores de elementos e pseudoelementos</h3>
+                <p>Selecionam um tipo de elemento <strong>(ex: p, h1)</strong> ou um pseudoelemento. </p>
+            </li>
+        </ul>
+
+    </div>
+    <br>
+    <div>
+        <h2>COMBINADORES</h2>
+        <h3>Explique a combinação de seletores, mostrando a combinação com espaço .primeiro h1, a combinação de filho .primeira > h1, a combinação de soma .primeira h1 + h1.</h3>
+        <section>
+        <h3>.primeiro h1</h3>
+        <p>Seleciona qualquer h1 que esteja dentro de um elemento com a classe .primeiro, em qualquer nível de profundidade (filho, neto, bisneto, etc.).</p>
+        <h3>.primeira > h1</h3>
+        <p>Seleciona apenas os elementos h1 que são filhos diretos de um elemento com a classe .primeira</p>
+        <h3>.primeira h1 + h1</h3>
+        <p>Seleciona o h1 que aparece imediatamente após outro h1, dentro de um elemento com a classe .primeira.</p>
+    </section>
+    </div>
+    <div>
+        <h2>PSEUDO-CLASSES</h2>
+        <h3>Explique o funcionamento das pseudo-classes: first-child, last-child, nth-child, nth-of-type</h3>
+        <p>As pseudo-classes CSS first-child, last-child, nth-child() e nth-of-type() <strong>servem para selecionar elementos com base na sua posição dentro do seu elemento pai.</strong> first-child e last-child selecionam, respetivamente, o primeiro e o último filho, enquanto nth-child() e nth-of-type() selecionam um elemento com base na sua posição entre todos os filhos (nth-child) ou entre irmãos do mesmo tipo (nth-of-type), contando a partir do início ou do fim da lista. </p>
+    </div>
+    <div>
+        <h2>DISPLAY INLINE & DISPLAY BLOCK</h2>
+        <h3>Explique as diferenças entre display inline e display block, inclusive as propriedades que podem ser aplicadas a um que não se aplicam ao outro.</h3>
+        <p>A principal diferença é que <strong> elementos display: block ocupam toda a largura disponível e iniciam numa nova linha, enquanto elementos display: inline ficam na mesma linha e ocupam apenas a largura do seu conteúdo.</strong> A propriedade width, height e margin-top/margin-bottom podem ser aplicadas a elementos block, mas não a elementos inline, que são influenciados principalmente pelo padding e margin-left/margin-right. </p>
+        <br>
+        <h3>Quais elementos são por padrão display inline e quais são display block.</h3>
+        <p>Por padrão, os elementos HTML como <strong>h1, p, div, header, section e article</strong> são display: block, enquanto <strong>span, a, strong, em e img</strong> são display: inline. Elementos block ocupam toda a largura disponível, iniciam em nova linha e aceitam width e height, enquanto elementos inline ocupam apenas o espaço necessário do seu conteúdo, permanecem na mesma linha e não aceitam width e height. </p>
+       </main>
+    </div>
+    
 </body>
 </html>
